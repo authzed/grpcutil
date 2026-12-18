@@ -1,6 +1,8 @@
 module github.com/authzed/grpcutil
 
-go 1.27.4
+go 1.27.0
+
+toolchain go1.27.4
 
 require (
 	github.com/certifi/gocertifi v0.0.0-20210507211836-431795d63e8d
